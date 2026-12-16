@@ -1,6 +1,6 @@
 # StarRailLT
 
-Hold a keyboard key to hold **LT** on a virtual Xbox 360 controller in Honkai: Star Rail (holding LT pauses the game).
+Hold a keyboard key to hold **LT** on a virtual Xbox 360 controller in Honkai: Star Rail (holding LT freezes the game) for ultimate casts.
 
 ## Requirements
 
@@ -12,7 +12,7 @@ Hold a keyboard key to hold **LT** on a virtual Xbox 360 controller in Honkai: S
 1. Install the ViGEmBus driver.
 2. Keep `StarRailLT.ahk` and `ViGEmClient.dll` in the same folder.
 3. Run `StarRailLT.ahk`. It will ask for admin rights, which it needs because Star Rail runs elevated.
-4. While Star Rail is focused, hold the `` ` `` / `~` key to hold LT.
+4. While Star Rail is focused, hold the `` ` `` / `~` key to the left of 1 to hold LT.
 
 To use a different key, change `HoldKey` at the top of the script (for example `"F1"` or `"XButton1"`).
 
