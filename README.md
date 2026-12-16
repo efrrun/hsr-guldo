@@ -1,6 +1,8 @@
-# StarRailLT
+# Honkai Star Rail Guldo (StarRailLT)
 
 Hold a keyboard key to hold **LT** on a virtual Xbox 360 controller in Honkai: Star Rail (holding LT freezes the game) for ultimate casts.
+
+![Guldo](https://www.tumblr.com/dbzgifs/tagged/Guldo)
 
 ## Requirements
 
